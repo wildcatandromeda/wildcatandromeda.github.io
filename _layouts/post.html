@@ -1,11 +1,7 @@
 ---
 layout: default
 ---
-<article>
-  <h1 class="page-title">{{ page.title | escape }}</h1>
-  <time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
-  <div class="post-body">
-    {{ content }}
-  </div>
-</article>
-<p class="back"><a href="{{ "/writings/" | relative_url }}">&larr; Writings</a></p>
+<h1 class="page-title">{{ page.title }}</h1>
+<time class="post-date">{{ page.date | date: "%B %-d, %Y" }}</time>
+{{ content }}
+<p class="back"><a href="/writings/">&larr; Writings</a></p>

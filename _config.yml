@@ -1,12 +1,10 @@
 title: Michael Holdsworth
-description: A personal website, with an audience of one.
-url: "https://michaelholdsworth.com"
-baseurl: ""
 
-# No theme: every layout and style lives in this repo.
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
+defaults:
+  - scope:
+      type: posts
+    values:
+      layout: post
 
 exclude:
   - README.md

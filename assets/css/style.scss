@@ -78,14 +78,12 @@ h1, h2, h3 { font-weight: 600; line-height: 1.25; }
 
 p { margin: 0 0 1.1em; }
 
-.intro { margin-bottom: 3rem; }
-
 .page-title {
   font-size: 1.6rem;
   margin: 0 0 0.3rem;
 }
 
-.page-title + :not(.post-date) { margin-top: 1.5rem; }
+.page-title + p { margin-top: 1.5rem; }
 
 .post-date {
   display: block;
@@ -100,7 +98,7 @@ p { margin: 0 0 1.1em; }
   font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  margin: 0 0 0.75rem;
+  margin: 3rem 0 0.75rem;
 }
 
 blockquote {

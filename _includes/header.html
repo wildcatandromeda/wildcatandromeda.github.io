@@ -1,11 +1,7 @@
 <header class="site-header">
-  <div class="wrapper">
-    <nav class="site-nav">
-      <a href="{{ "/" | relative_url }}">Home</a>
-      <span class="nav-divider">|</span>
-      <a href="{{ "/about/" | relative_url }}">About</a>
-      <span class="nav-divider">|</span>
-      <a href="{{ "/writings/" | relative_url }}">Writings</a>
-    </nav>
-  </div>
+  <a class="site-name" href="{{ "/" | relative_url }}">{{ site.title }}</a>
+  <nav class="site-nav">
+    <a href="{{ "/about/" | relative_url }}">About</a>
+    <a href="{{ "/writings/" | relative_url }}">Writings</a>
+  </nav>
 </header>

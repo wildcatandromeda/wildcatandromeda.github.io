@@ -1,6 +1,5 @@
 ---
 layout: home
-title: Home
 ---
 
-Welcome. This is my personal website.
+Welcome. This is where I write about whatever is top of mind.

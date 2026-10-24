@@ -1,18 +1,12 @@
 title: Michael Holdsworth
+description: A personal website, with an audience of one.
+url: "https://michaelholdsworth.com"
 baseurl: ""
-url: ""
 
-# Theme
-theme: minima
-minima:
-  skin: classic
-
-# Plugins GitHub Pages supports automatically
+# No theme: every layout and style lives in this repo.
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
 
-# Show newest posts first (default), 10 per page
-paginate: 10
-paginate_path: "/writings/page:num/"
-
-# Nothing else needs to change here for a simple site.
+exclude:
+  - README.md

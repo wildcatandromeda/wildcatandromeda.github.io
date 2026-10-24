@@ -74,3 +74,8 @@ Your setup:
 ## Editing the About page or homepage text
 Just open `about.md` or `index.md` in GitHub, click the pencil (edit) icon,
 change the text, and commit.
+
+## Design
+No theme. All markup is in `_layouts/` and `_includes/`; all styling is in
+`assets/css/style.scss` (colors are the variables at the top). Posting works
+exactly as described above.
